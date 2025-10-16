@@ -1,6 +1,5 @@
-import { useEffect, JSX } from 'react';
+import { useEffect, type JSX } from 'react';
 import { GetStaticPaths, GetStaticProps } from 'next';
-import sites from '.sitecore/sites.json';
 import NotFound from 'src/NotFound';
 import Layout from 'src/Layout';
 import {
@@ -15,8 +14,9 @@ import { isDesignLibraryPreviewData } from '@sitecore-content-sdk/nextjs/editing
 import client from 'lib/sitecore-client';
 import components from '.sitecore/component-map';
 import scConfig from 'sitecore.config';
+import sites from '.sitecore/sites.json';
 
-const SitecorePage = ({ page, notFound, componentProps }: SitecorePageProps): JSX.Element => {
+const SitecorePage = ({ notFound, componentProps, page }: SitecorePageProps): JSX.Element => {
   useEffect(() => {
     // Since Sitecore Editor does not support Fast Refresh, need to refresh editor chromes after Fast Refresh finished
     handleEditorFastRefresh();
@@ -29,7 +29,7 @@ const SitecorePage = ({ page, notFound, componentProps }: SitecorePageProps): JS
 
   return (
     <ComponentPropsContext value={componentProps || {}}>
-      <SitecoreProvider componentMap={components} api={scConfig.api} page={page}>
+      <SitecoreProvider componentMap={components} page={page} api={scConfig.api}>
         <Layout page={page} />
       </SitecoreProvider>
     </ComponentPropsContext>
@@ -88,10 +88,7 @@ export const getStaticProps: GetStaticProps = async (context) => {
   if (page) {
     props = {
       page,
-      dictionary: await client.getDictionary({
-        site: page.siteName,
-        locale: page.locale,
-      }),
+      dictionary: await client.getDictionary({ site: page.siteName, locale: page.locale }),
       componentProps: await client.getComponentData(page.layout, context, components),
     };
   }
@@ -103,7 +100,7 @@ export const getStaticProps: GetStaticProps = async (context) => {
     // Next.js will attempt to re-generate the page:
     // - When a request comes in
     // - At most once every 5 seconds
-    revalidate: 5, // In seconds
+    revalidate: 60, // In seconds
     notFound: !page,
   };
 };

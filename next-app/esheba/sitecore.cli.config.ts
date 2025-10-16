@@ -26,6 +26,6 @@ export default defineCliConfig({
   componentMap: {
     paths: ['src/components'],
     // Exclude content-sdk auxillary components
-    exclude: ['src/components/content-sdk/*'],
+    exclude: ['src/components/content-sdk/*', 'src/components/ui/*', 'src/components/lib/*'],
   },
 });

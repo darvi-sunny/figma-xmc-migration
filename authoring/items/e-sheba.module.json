@@ -1,0 +1,17 @@
+{
+  "$schema": "../../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "ESheba",
+  "items": {
+	"path": "e-sheba",
+    "includes": [
+      {
+        "name": "templates",
+        "path": "/sitecore/templates/ESheba"
+      },
+      {
+        "name": "renderings",
+        "path": "/sitecore/layout/Renderings/ESheba"
+      }
+    ]
+  }
+}

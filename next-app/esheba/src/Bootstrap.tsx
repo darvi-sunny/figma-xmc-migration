@@ -1,8 +1,8 @@
 import { useEffect, JSX } from 'react';
 import { CloudSDK } from '@sitecore-cloudsdk/core/browser';
-import { SitecorePageProps } from '@sitecore-content-sdk/nextjs';
 import '@sitecore-cloudsdk/events/browser';
 import config from 'sitecore.config';
+import { SitecorePageProps } from '@sitecore-content-sdk/nextjs';
 
 /**
  * The Bootstrap component is the entry point for performing any initialization logic
@@ -12,13 +12,13 @@ const Bootstrap = (props: SitecorePageProps): JSX.Element | null => {
   const { page } = props;
 
   // Browser ClientSDK init allows for page view events to be tracked
-
   useEffect(() => {
     if (!page) {
       return;
     }
 
-    const mode = page.mode;
+    const { mode } = page;
+
     if (process.env.NODE_ENV === 'development')
       console.debug('Browser Events SDK is not initialized in development environment');
     else if (!mode.isNormal)

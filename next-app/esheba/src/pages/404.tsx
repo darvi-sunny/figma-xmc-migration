@@ -1,11 +1,12 @@
-import { SitecoreProvider, SitecorePageProps, ErrorPage, Page } from '@sitecore-content-sdk/nextjs';
+import { SitecoreProvider, SitecorePageProps, Page, ErrorPage } from '@sitecore-content-sdk/nextjs';
 import NotFound from 'src/NotFound';
 import Layout from 'src/Layout';
 import { GetStaticProps } from 'next';
 import scConfig from 'sitecore.config';
 import client from 'lib/sitecore-client';
 import components from '.sitecore/component-map';
-import { JSX } from 'react';
+
+import type { JSX } from 'react';
 
 const Custom404 = (props: SitecorePageProps): JSX.Element => {
   if (!(props && props.page)) {

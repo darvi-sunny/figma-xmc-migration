@@ -1,7 +1,7 @@
-# Skate Park - Demo Site (NextJS) - nextjsstarter
+# SYNC - Demo Site (NextJS) - kit-nextjs-product-starter
 
 ## Overview
-Skate Park is a simple website with sample Component implementation showcasing data source handling and other essentials. This demo site is built to showcase XM Cloud capabilities using the Content SDK.
+SYNC is a clean, bold, product-focused site template with a homepage, subpage, navigation, and footer. It showcases a company offering speakers, headphones and other audio geear. This demo site is built to showcase XM Cloud capabilities using the Content SDK.
 
 ## Developer Expectations:
 * Tailwind-based styling (Shadcn)
@@ -16,13 +16,13 @@ Skate Park is a simple website with sample Component implementation showcasing d
 1. Clone the repository (if not yet done) 
     ```git clone https://github.com/Sitecore/xmcloud-starter-js```
 2. Starting from the root of the repository navigate to site app folder
-    ```cd examples\kit-nextjs-skate-park\```
+    ```cd examples\kit-nextjs-product-listing\```
 3. Copy the environment file ```.env.remote.example```
 4. Rename the copied file to ```.env.local```
 5. Edit ```.env.local``` and provide a value for ```SITECORE_EDGE_CONTEXT_ID```, ```NEXT_PUBLIC_DEFAULT_SITE_NAME```, ```NEXT_PUBLIC_SITECORE_EDGE_CONTEXT_ID```, ```SITECORE_EDITING_SECRET```. (More info: [Environment variables in XM Cloud](https://doc.sitecore.com/xmc/en/developers/xm-cloud/get-the-environment-variables-for-a-site.html))
 
 6. Install dependencies:
-   from ```kit-nextjs-skate-park``` run ```npm install```
+   from ```kit-nextjs-product-listing``` run ```npm install```
 7. Run the site locally: 
     ```npm run dev```
 8. Access the site:
@@ -36,7 +36,7 @@ If you have not enabled the split deployment feature your edting hosts are autom
 3. Select Project that has been deployed
 4. Switch to tab "Editing Hosts"
 5. Click "Add editing host"
-6. Provide Editing host name  ```nextjsstarter``` as per xmcloud.build.json
+6. Provide Editing host name  ```kit-nextjs-product-starter``` as per xmcloud.build.json
 7. Check if the link to authoring environment is set correctly (should be by default)
 8.  Check if the source code provider is set correctly (should be by default)
 9. Check if the GitHub Account is set correctly (should be by default)
