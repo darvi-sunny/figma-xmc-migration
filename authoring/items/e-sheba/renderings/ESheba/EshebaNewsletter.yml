@@ -12,7 +12,10 @@ SharedFields:
   Value: Applications/32x32/mail.png
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "858488bb-4747-4237-81de-77dce02f13c6"
+  Value: "0db9c8c3-2849-4eac-a09a-cf58cc050003"
+- ID: "e829c217-5e94-4306-9c48-2634b094fdc2"
+  Hint: OtherProperties
+  Value: IsRenderingsWithDynamicPlaceholders=true
 Languages:
 - Language: en
   Versions:
@@ -23,11 +26,11 @@ Languages:
       Value: 20250113T120000Z
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "d31cde94-4ec9-4a80-b2de-2b243867be06"
+      Value: "260ab600-30b2-4b1a-901b-737dc388436b"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\darvi.sunny@tadigital.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20251014T131110Z
+      Value: 20251022T083246Z

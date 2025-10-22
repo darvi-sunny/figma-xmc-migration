@@ -1,8 +1,8 @@
----
+﻿---
 ID: "b3c4d5e6-f1a2-4b5c-8d9e-0f1a2b3c4d5e"
 Parent: "f1a2b3c4-d5e6-4f5a-8b9c-0d1e2f3a4b5c"
 Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
-Path: /sitecore/templates/ESheba/Component Templates/Hero/Data/Subheading
+Path: /sitecore/templates/ESheba/Component Templates/Hero/Data/subheading
 SharedFields:
 - ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
   Hint: Type

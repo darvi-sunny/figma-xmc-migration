@@ -1,0 +1,20 @@
+﻿---
+ID: "b6c7d8e9-f0a1-2b3c-4d5e-6f7a8b9c0d1e"
+Parent: "d2e3f4a5-b6c7-8d9e-0f1a-2b3c4d5e6f7a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/ESheba/Component Templates/Quality Health/Data/ctaText
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 400
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250120T120000Z

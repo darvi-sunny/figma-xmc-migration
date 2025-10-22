@@ -1,4 +1,10 @@
-import { type ComponentRendering, type Field, Text, RichText } from '@sitecore-content-sdk/nextjs';
+import {
+  type ComponentRendering,
+  type Field,
+  Text,
+  RichText,
+  RichTextField,
+} from '@sitecore-content-sdk/nextjs';
 import { TestimonialCard } from '@/components/ui/TestimonialCard';
 
 interface TestimonialItem {
@@ -8,7 +14,7 @@ interface TestimonialItem {
     role: Field<string>;
     avatar: Field<{ src: string; alt: string }>;
     rating: Field<number>;
-    content: Field<string>;
+    content: RichTextField;
   };
 }
 
@@ -25,7 +31,7 @@ interface TestimonialsProps {
   fields: TestimonialsFields;
 }
 
-export const Testimonials = ({ fields }: TestimonialsProps) => {
+export const Default = ({ fields }: TestimonialsProps) => {
   return (
     <section className="py-16 bg-blue-50">
       <div className="container mx-auto px-4">

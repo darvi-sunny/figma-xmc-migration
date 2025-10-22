@@ -1,0 +1,44 @@
+﻿---
+ID: "d744c9ab-e693-4fdb-86e2-25ef820b4c6a"
+Parent: "1c16c488-a732-41ac-b9ce-5fbf61688b3d"
+Template: "1c16c488-a732-41ac-b9ce-5fbf61688b3d"
+Path: /sitecore/templates/Project/Figma Collection/Landing Page/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {638DF458-5166-4E34-8FC4-AA60081D525A}
+    {86DB1C4F-5A37-4666-80E5-FF23164B0F1F}
+    {1FD1C4CE-915D-47F4-A8EB-D54B36B26F8C}
+    {1C16C488-A732-41AC-B9CE-5FBF61688B3D}
+    {D84F9FD6-24C6-4F74-A7A8-98C1F5562B03}
+    {3D4CBCE1-917C-45F1-881B-2F987C5C9B40}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "a75f7913-495d-4e0c-ae3f-a750bf88acd7"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251016T135020Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0dddea72-24b9-4374-bc83-226bf1d9f3b0"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20251016T135021Z

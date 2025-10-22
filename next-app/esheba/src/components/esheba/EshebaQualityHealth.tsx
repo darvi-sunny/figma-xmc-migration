@@ -4,15 +4,17 @@ import {
   Text,
   RichText,
   Image,
+  RichTextField,
+  LinkField,
 } from '@sitecore-content-sdk/nextjs';
 
 interface QualityHealthFields {
   heading: Field<string>;
   subheading: Field<string>;
-  description: Field<string>;
+  description: RichTextField;
   image: Field<{ src: string; alt: string }>;
   ctaText: Field<string>;
-  ctaLink: Field<string>;
+  ctaLink: LinkField;
 }
 
 interface QualityHealthProps {
@@ -20,7 +22,7 @@ interface QualityHealthProps {
   fields: QualityHealthFields;
 }
 
-export const QualityHealth = ({ fields }: QualityHealthProps) => {
+export const Default = ({ fields }: QualityHealthProps) => {
   return (
     <section className="py-16 bg-white">
       <div className="container mx-auto px-4">

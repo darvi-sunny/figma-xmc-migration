@@ -1,0 +1,47 @@
+﻿---
+ID: "699073c0-8bdc-43cc-91a1-dfcfaa143e0c"
+Parent: "f56655a1-318f-41ef-8e56-69f2f335009c"
+Template: "b8c9d0e1-f2a3-4b5c-6d7e-8f9a0b1c2d3e"
+Path: /sitecore/content/Figma Collection/esheba/Data/Header
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251022T065023Z
+    - ID: "26ec6f23-01b7-4541-81e2-72875eaabb49"
+      Hint: loginText
+      Value: Log in
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "54448f8d-663a-420a-b833-e2d8ca433d7e"
+      Hint: signupText
+      Value: Sign Up
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "dcdf3617-d229-45ed-9430-e8629dd8435c"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "d0e1f2a3-b4c5-6d7e-8f9a-0b1c2d3e4f5a"
+      Hint: logo
+      Value: "E-sheba"
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20251022T065716Z
+    - ID: "f7a69d25-d124-46ff-8e9a-c9279b97833f"
+      Hint: navigationItems
+      Value: |
+        {A256A88B-CF9A-42BA-A3E0-055BE3BFFF18}
+        {6A61A26F-92F3-4C85-9C98-272E8DC5A25F}
+        {60999059-F2F4-42D1-8FB0-1A81A09D9EC4}
+        {6714BC16-BB2E-4DC9-8E72-044063A98E7B}

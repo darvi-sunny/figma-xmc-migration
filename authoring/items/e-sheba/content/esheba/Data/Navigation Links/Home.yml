@@ -1,0 +1,38 @@
+﻿---
+ID: "a256a88b-cf9a-42ba-a3e0-055be3bfff18"
+Parent: "fd14a22e-2365-48cb-b5d6-77ca3201d207"
+Template: "79be5227-7697-4b2b-aff1-44f2c548eabe"
+Path: /sitecore/content/Figma Collection/esheba/Data/Navigation Links/Home
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251022T065401Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "847978de-7771-472d-927e-7d156779e94b"
+      Hint: link
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="_blank" querystring="" id="{E94A74E8-9D6D-451E-9A9B-803195139D1C}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1b2da4ee-5fe1-4d4d-9067-dd4a27eda611"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20251022T065620Z
+    - ID: "dc551c74-faf2-43a7-b965-664c25098615"
+      Hint: title
+      Value: Home

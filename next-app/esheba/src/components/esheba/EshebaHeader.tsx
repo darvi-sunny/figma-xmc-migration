@@ -1,6 +1,6 @@
 import { type ComponentRendering, type Field, Text, Link } from '@sitecore-content-sdk/nextjs';
 
-interface NavItem {
+interface LinkItem {
   id: string;
   fields: {
     title: Field<string>;
@@ -10,7 +10,7 @@ interface NavItem {
 
 interface HeaderFields {
   logo: Field<string>;
-  navigationItems: NavItem[];
+  navigationItems: LinkItem[];
   loginText: Field<string>;
   signupText: Field<string>;
 }
@@ -20,9 +20,10 @@ interface HeaderProps {
   fields: HeaderFields;
 }
 
-export const Header = ({ fields }: HeaderProps) => {
+export const Default = ({ fields }: HeaderProps) => {
+  console.log('EshebaHeader fields:', fields);
   return (
-    <header className="bg-white shadow-sm fixed top-0 left-0 right-0 z-50">
+    <div className="bg-white shadow-sm fixed top-0 left-0 right-0 z-50">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <div className="text-2xl font-bold text-blue-600">
@@ -49,6 +50,6 @@ export const Header = ({ fields }: HeaderProps) => {
           </div>
         </div>
       </div>
-    </header>
+    </div>
   );
 };

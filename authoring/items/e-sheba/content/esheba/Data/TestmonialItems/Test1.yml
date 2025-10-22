@@ -1,0 +1,47 @@
+﻿---
+ID: "963f1a77-2e16-4781-87ec-7a427f9ce53a"
+Parent: "78c06e0e-45a2-4399-8e25-b3cf54cce985"
+Template: "75a3e3aa-7a37-4e6c-b13f-38dd3b6494fd"
+Path: /sitecore/content/Figma Collection/esheba/Data/TestmonialItems/Test1
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1f60a7d8-584f-4684-9595-dad530749e15"
+      Hint: role
+      Value: CEO, XYZ
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251022T102313Z
+    - ID: "3150eba8-5482-43b3-98d3-e409d401dd20"
+      Hint: name
+      Value: Jane Cooper
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "5b86b2ba-a611-4f7a-97ed-47d629df1c18"
+      Hint: avatar
+      Value: |
+        <image mediaid="{88098079-FB02-4BBE-980C-FC70A3F9E7DC}" />
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "82d2fc40-0adf-4101-9d55-ff295a47f4f8"
+      Hint: content
+      Value: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.
+    - ID: "8cbd6828-ed98-4dc2-8650-67054f0179c2"
+      Hint: rating
+      Value: 5
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3683921f-53ef-45c0-8831-37877276561a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20251022T102942Z

@@ -1,0 +1,54 @@
+﻿---
+ID: "6e5e6b63-b223-4aea-b528-5d35e44f9e3b"
+Parent: "f56655a1-318f-41ef-8e56-69f2f335009c"
+Template: "e1f2a3b4-c5d6-7e8f-9a0b-1c2d3e4f5a6b"
+Path: /sitecore/content/Figma Collection/esheba/Data/Footer
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251020T151132Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "7cfa37da-2421-4555-b8bd-483f473d9d48"
+      Hint: copyright
+      Value: &copy;2022 All Right Reserved
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f743f090-43dd-4b3c-9514-45d1b93c94aa"
+    - ID: "a3b4c5d6-e7f8-9a0b-1c2d-3e4f5a6b7c8d"
+      Hint: logo
+      Value: "E-sheba"
+    - ID: "a3e7ecdc-7cab-4599-a4ef-8f23e30608bc"
+      Hint: addressMap
+      Value: |
+        <image mediaid="{C19DC12B-E983-4EC4-84B9-D7E64ED54042}" />
+    - ID: "b4c5d6e7-f8a9-0b1c-2d3e-4f5a6b7c8d9e"
+      Hint: description
+      Value: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper integer sit. In turpis elementum amet, cras ullamcorper sed.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "c5d6e7f8-a9b0-1c2d-3e4f-5a6b7c8d9e0f"
+      Hint: links
+      Value: |
+        {3129EEC3-C9A2-47B5-BD36-B0FBEE782CF8}
+        {BD8F5699-9A93-4735-A621-95EB1BC0A8CC}
+        {ED8D3094-1F2F-491A-94CD-9FB78E267416}
+        {8A403FAE-4E6C-45F1-BE43-0141623B7132}
+    - ID: "d6e7f8a9-b0c1-2d3e-4f5a-6b7c8d9e0f1a"
+      Hint: addressHeading
+      Value: Address
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20251022T073444Z

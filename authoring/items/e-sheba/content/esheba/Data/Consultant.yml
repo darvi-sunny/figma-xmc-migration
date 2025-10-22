@@ -1,0 +1,40 @@
+﻿---
+ID: "9fa6432a-1ec2-4f2d-acd1-6944100d599f"
+Parent: "f56655a1-318f-41ef-8e56-69f2f335009c"
+Template: "e6f1a2b3-c4d5-4e5f-8a9b-0c1d2e3f4a5b"
+Path: /sitecore/content/Figma Collection/esheba/Data/Consultant
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251016T164126Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "dbd80de1-d506-4d89-a5a1-3790fae2718c"
+    - ID: "a2b3c4d5-e6f1-4a5b-8c9d-0e1f2a3b4c5e"
+      Hint: heading
+      Value: Consultant Heading
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20251016T164156Z
+    - ID: "ea15ca02-17aa-4c8f-a5ec-c7c228c7bb11"
+      Hint: specialists
+      Value: |
+        {7ECFCA89-8B20-4AB5-A2CF-329465A15217}
+        {54266DD6-F6FF-4552-86F3-43DFD23A340C}
+        {2BCD72DF-F047-4BEC-AF72-E036062C3289}

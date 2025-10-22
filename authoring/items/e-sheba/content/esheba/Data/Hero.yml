@@ -1,0 +1,44 @@
+﻿---
+ID: "c5c31b4b-32f9-4928-8455-91ef625545a8"
+Parent: "f56655a1-318f-41ef-8e56-69f2f335009c"
+Template: "e1f2a3b4-c5d6-4e5f-8a9b-0c1d2e3f4a5b"
+Path: /sitecore/content/Figma Collection/esheba/Data/Hero
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251022T081841Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "53c3f251-37af-491c-aab8-26c7cbcf7598"
+    - ID: "a2b3c4d5-e6f1-4a5b-8c9d-0e1f2a3b4c5d"
+      Hint: heading
+      Value: Find & Search Your Doctor
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "c4d5e6f1-a2b3-4c5d-8e9f-0a1b2c3d4e5f"
+      Hint: description
+      Value: |
+        <p classname="text-gray-600 text-lg">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.
+        </p>
+    - ID: "d5e6f1a2-b3c4-4d5e-8f9a-0b1c2d3e4f5a"
+      Hint: heroImage
+      Value: |
+        <image mediaid="{4625B50E-BE43-4BD6-848C-4C8F7D31866B}" />
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20251022T082359Z

@@ -12,7 +12,10 @@ SharedFields:
   Value: Applications/32x32/heart.png
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "9f2e6520-2962-4297-bacf-1848d22df397"
+  Value: "805db5a5-e4c2-4da8-9d68-e0ec4fa15684"
+- ID: "e829c217-5e94-4306-9c48-2634b094fdc2"
+  Hint: OtherProperties
+  Value: IsRenderingsWithDynamicPlaceholders=true
 Languages:
 - Language: en
   Versions:
@@ -23,11 +26,11 @@ Languages:
       Value: 20250113T120000Z
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "5d7fbb38-a1df-4ed8-9580-021ee1923834"
+      Value: "d94002bf-d898-4496-83e9-cca4e5286d69"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\darvi.sunny@tadigital.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20251014T131109Z
+      Value: 20251022T083257Z

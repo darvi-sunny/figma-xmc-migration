@@ -4,6 +4,7 @@ import {
   Text,
   RichText,
   Image,
+  RichTextField,
 } from '@sitecore-content-sdk/nextjs';
 import { Facebook, Instagram, Twitter } from 'lucide-react';
 
@@ -11,7 +12,7 @@ interface LinkItem {
   id: string;
   fields: {
     title: Field<string>;
-    url: Field<string>;
+    link: Field<string>;
   };
 }
 
@@ -22,7 +23,7 @@ interface FooterFields {
   links: LinkItem[];
   addressHeading: Field<string>;
   addressMap: Field<{ src: string; alt: string }>;
-  copyright: Field<string>;
+  copyright: RichTextField;
 }
 
 interface FooterProps {
@@ -30,9 +31,9 @@ interface FooterProps {
   fields: FooterFields;
 }
 
-export const Footer = ({ fields }: FooterProps) => {
+export const Default = ({ fields }: FooterProps) => {
   return (
-    <footer className="bg-blue-600 text-white py-12">
+    <section className="bg-blue-600 text-white py-12">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           <div>
@@ -68,9 +69,9 @@ export const Footer = ({ fields }: FooterProps) => {
           </div>
         </div>
         <div className="border-t border-blue-500 pt-6 text-center text-blue-100">
-          <Text field={fields.copyright} />
+          <RichText field={fields.copyright} />
         </div>
       </div>
-    </footer>
+    </section>
   );
 };

@@ -1,0 +1,47 @@
+﻿---
+ID: "54266dd6-f6ff-4552-86f3-43dfd23a340c"
+Parent: "762271fc-1dab-4bd7-801e-34ddb044aa8c"
+Template: "b3c4d5e6-f1a2-4b5c-8d9e-0f1a2b3c4d5f"
+Path: /sitecore/content/Figma Collection/esheba/Data/Specialists/Special3
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251016T163729Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9a20fa02-f848-45f1-9822-703faa95b528"
+    - ID: "a2b3c4d5-e6f1-4a5b-8c9d-0e1f2a3b4c5f"
+      Hint: highlighted
+      Value: 
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "d5e6f1a2-b3c4-4d5e-8f9a-0b1c2d3e4f5b"
+      Hint: title
+      Value: Rajini
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20251016T163935Z
+    - ID: "e6f1a2b3-c4d5-4e5f-8a9b-0c1d2e3f4a5c"
+      Hint: description
+      Value: |
+        Test description
+        <div id="gtx-trans" style="position: absolute; left: 12px; top: 18.2222px;">
+        <div class="gtx-trans-icon">&nbsp;</div>
+        </div>
+    - ID: "f1a2b3c4-d5e6-4f5a-8b9c-0d1e2f3a4b5e"
+      Hint: icon
+      Value: Brain

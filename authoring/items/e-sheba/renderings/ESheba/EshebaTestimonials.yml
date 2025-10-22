@@ -12,7 +12,10 @@ SharedFields:
   Value: Applications/32x32/star.png
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "7712732a-e683-4093-9034-091c3021627c"
+  Value: "425d4956-8557-4a2c-85c4-4a3b5c1d1315"
+- ID: "e829c217-5e94-4306-9c48-2634b094fdc2"
+  Hint: OtherProperties
+  Value: IsRenderingsWithDynamicPlaceholders=true
 Languages:
 - Language: en
   Versions:
@@ -23,11 +26,11 @@ Languages:
       Value: 20250113T120000Z
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "cf90e158-f21f-486e-8415-ae33de6bab83"
+      Value: "dd1042cc-ae50-4c06-8f53-901012d2a106"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\darvi.sunny@tadigital.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20251014T131111Z
+      Value: 20251022T083306Z

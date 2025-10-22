@@ -1,0 +1,59 @@
+﻿---
+ID: "802753b4-ffdc-4b28-a9b7-d9ee14b4c156"
+Parent: "f56655a1-318f-41ef-8e56-69f2f335009c"
+Template: "c1d2e3f4-a5b6-7c8d-9e0f-1a2b3c4d5e6f"
+Path: /sitecore/content/Figma Collection/esheba/Data/Quality Health
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0e88431b-b388-4759-af54-db831a3dbc4d"
+      Hint: ctaLink
+      Value: |
+        <link text="" anchor="" linktype="internal" class="" title="" target="_blank" querystring="" id="{E94A74E8-9D6D-451E-9A9B-803195139D1C}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20251022T103356Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9c2f11fc-7834-4186-828b-73ac544cc29a"
+    - ID: "a5b6c7d8-e9f0-1a2b-3c4d-5e6f7a8b9c0d"
+      Hint: image
+      Value: |
+        <image mediaid="{D9A81835-C426-41C1-B821-D28A963A7F15}" />
+    - ID: "b6c7d8e9-f0a1-2b3c-4d5e-6f7a8b9c0d1e"
+      Hint: ctaText
+      Value: Learn More
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\darvi.sunny@tadigital.com
+    - ID: "c689b6f3-6b2f-468d-8736-dbe35fcdd2e2"
+      Hint: subheading
+      Value: |
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nec risus ullamcorper integer sit. In turpis elementum amet, cras ullamcorper sed. Nulla sed ut dignissim proin sed. Sed nunc et id amet.
+        
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nec risus ullamcorper integer sit. In turpis elementum amet, cras ullamcorper sed. Nulla sed ut dignissim proin sed. Sed nunc et id amet.
+        
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nec risus ullamcorper integer sit. In turpis elementum amet, cras ullamcorper sed. Nulla sed ut dignissim proin sed. Sed nunc et id amet.
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20251022T103633Z
+    - ID: "e3f4a5b6-c7d8-9e0f-1a2b-3c4d5e6f7a8b"
+      Hint: heading
+      Value: The Future of Quality Health
+    - ID: "f4a5b6c7-d8e9-0f1a-2b3c-4d5e6f7a8b9c"
+      Hint: description
+      Value: |
+        <p style="color: oklch(0.446 0.03 256.802); background-color: #ffffff; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; padding: 0px; border: 0px solid oklch(0.922 0 0);">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nec risus ullamcorper integer sit. In turpis elementum amet, cras ullamcorper sed. Nulla sed ut dignissim proin sed. Sed nunc et id amet.</p>
+        <p style="color: oklch(0.446 0.03 256.802); background-color: #ffffff; margin: 0px; padding: 0px; border: 0px solid oklch(0.922 0 0);">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nec risus ullamcorper integer sit. In turpis elementum amet, cras ullamcorper sed. Nulla sed ut dignissim proin sed. Sed nunc et id amet.</p>
+        <p style="color: oklch(0.446 0.03 256.802); background-color: #ffffff; margin-top: 0px; margin-right: 0px; margin-left: 0px; padding: 0px; border: 0px solid oklch(0.922 0 0);">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nec risus ullamcorper integer sit. In turpis elementum amet, cras ullamcorper sed. Nulla sed ut dignissim proin sed. Sed nunc et id amet.</p>

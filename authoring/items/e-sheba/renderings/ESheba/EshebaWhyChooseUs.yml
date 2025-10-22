@@ -12,7 +12,10 @@ SharedFields:
   Value: Applications/32x32/check.png
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "20cfaf4c-de59-41d1-82c3-75ddf85555de"
+  Value: "f897a056-b80e-4a5a-9c3e-8e94f2013d21"
+- ID: "e829c217-5e94-4306-9c48-2634b094fdc2"
+  Hint: OtherProperties
+  Value: IsRenderingsWithDynamicPlaceholders=true
 Languages:
 - Language: en
   Versions:
@@ -23,11 +26,11 @@ Languages:
       Value: 20250113T120000Z
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "64c0cb72-69e9-46ca-9125-9e4ac3170655"
+      Value: "4133981f-c2e6-42a9-ab5b-7f19b3971de3"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\darvi.sunny@tadigital.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20251014T131110Z
+      Value: 20251022T083316Z

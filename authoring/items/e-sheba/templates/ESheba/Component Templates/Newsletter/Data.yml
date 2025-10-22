@@ -1,0 +1,17 @@
+---
+ID: "f8a9b0c1-d2e3-4f5a-6b7c-8d9e0f1a2b3c"
+Parent: "e7f8a9b0-c1d2-3e4f-5a6b-7c8d9e0f1a2b"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/ESheba/Component Templates/Newsletter/Data
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "Office/32x32/data.png"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250120T120000Z

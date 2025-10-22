@@ -8,9 +8,21 @@
         "name": "templates",
         "path": "/sitecore/templates/ESheba"
       },
+	  {
+        "name": "templates-site-collection",
+        "path": "/sitecore/templates/Project/Figma Collection"
+      },
       {
         "name": "renderings",
         "path": "/sitecore/layout/Renderings/ESheba"
+      },
+	  {
+        "name": "media",
+        "path": "/sitecore/media library/Feature/Esheba"
+      },
+	  {
+        "name": "content",
+        "path": "/sitecore/content/Figma Collection/esheba"
       }
     ]
   }

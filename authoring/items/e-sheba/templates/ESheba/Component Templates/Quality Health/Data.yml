@@ -1,0 +1,17 @@
+---
+ID: "d2e3f4a5-b6c7-8d9e-0f1a-2b3c4d5e6f7a"
+Parent: "c1d2e3f4-a5b6-7c8d-9e0f-1a2b3c4d5e6f"
+Template: "e269fbb5-3750-427a-9149-7aa950b49301"
+Path: /sitecore/templates/ESheba/Component Templates/Quality Health/Data
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "Office/32x32/data.png"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20250120T120000Z

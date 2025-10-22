@@ -1,4 +1,4 @@
-import { type Field, Text, RichText, Image } from '@sitecore-content-sdk/nextjs';
+import { type Field, Text, RichText, Image, RichTextField } from '@sitecore-content-sdk/nextjs';
 import { Star } from 'lucide-react';
 
 interface TestimonialCardProps {
@@ -7,7 +7,7 @@ interface TestimonialCardProps {
     role: Field<string>;
     avatar: Field<{ src: string; alt: string }>;
     rating: Field<number>;
-    content: Field<string>;
+    content: RichTextField;
   };
 }
 
